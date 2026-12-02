@@ -1,0 +1,44 @@
+.articulo{ padding:40px 0 64px; max-width:780px; }
+
+.barra-edicion{
+  display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px;
+  background:#eef7f6; border:1px solid #cfe8e4; border-radius:8px; padding:12px 16px; margin-bottom:18px;
+}
+.barra-edicion p{ margin:0; font-size:13.5px; color:#0a3860; }
+.barra-edicion .botones{ display:flex; gap:8px; flex-shrink:0; }
+.barra-edicion button{
+  font-family:inherit; font-size:13.5px; font-weight:600; border-radius:6px; padding:8px 14px;
+  cursor:pointer; border:1px solid transparent; transition:opacity .15s ease;
+}
+#btnGuardar{ background:#0f8a7e; color:#fff; }
+#btnRestablecer{ background:transparent; color:#0a3860; border-color:#dfe6e5; }
+.barra-edicion button:hover{ opacity:.85; }
+
+.aviso{
+  display:block; height:0; overflow:visible; font-size:13px; font-weight:600; color:#0f8a7e;
+  opacity:0; transform:translateY(-6px); transition:opacity .2s ease, transform .2s ease; margin-bottom:6px;
+}
+.aviso.mostrar{ opacity:1; transform:translateY(0); }
+
+.editable{
+  outline:1px dashed transparent; outline-offset:4px; border-radius:4px;
+  transition:outline-color .15s ease, background-color .15s ease; cursor:text;
+}
+.editable:hover{ outline-color:#b9d8d4; }
+.editable:focus{ outline:1px dashed #0f8a7e; background:#f6fbfa; }
+
+.migas{ font-size:13px; color:#6b7377; margin-bottom:22px; }
+.migas a{ color:#0f8a7e; font-weight:600; }
+.migas a:hover{ text-decoration:underline; }
+
+.cat{
+  display:inline-block; font-size:12px; font-weight:700; letter-spacing:.02em; color:#0f8a7e;
+  background:#e7f3f1; padding:5px 12px; border-radius:999px; margin-bottom:14px;
+}
+article h1{ font-size:32px; line-height:1.25; color:#0a3860; margin:0 0 10px; }
+.meta{ font-size:14px; color:#6b7377; margin:0 0 26px; }
+.portada{ width:100%; border-radius:8px; margin-bottom:28px; }
+.cuerpo p{ font-size:16.5px; color:#3a3f44; margin:0 0 18px; max-width:70ch; }
+.volver{ display:inline-block; margin-top:20px; font-size:15px; font-weight:600; color:#0f8a7e; }
+.volver:hover{ text-decoration:underline; }
+@media (max-width:520px){ article h1{ font-size:26px; } }

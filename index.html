@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instituto Tecnológico | Inicio</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Práctica 1 HTML y CSS | Elaborado por: ____________________ -->
+
+<div class="gob"><div class="wrap"><a href="#inicio"><img src="img/logo-gobierno.svg" alt="Gobierno"></a></div></div>
+
+<div class="logos"><div class="wrap">
+  <div class="l">
+    <a href="#inicio"><img src="img/logo gob.png" alt="Logo 1"></a>
+    <a href="#inicio"><img src="img/logo tec.jpg" alt="Logo 2"></a>
+  </div>
+  <div class="iconos">
+    <a href="https://www.facebook.com/tecnologicode.tuxtepec/" target="_blank" rel="noopener"><img src="img/icono1.svg" alt="Facebook"></a>
+    <a href="https://www.instagram.com/tecnm_tuxtepec" target="_blank" rel="noopener"><img src="img/icono2.svg" alt="Instagram"></a>
+
+  </div>
+</div></div>
+
+<nav class="menu"><div class="wrap">
+  <a class="brand" href="#inicio"><img src="img/logo-menu.png" alt="Logo"></a>
+  <ul>
+    <li class="on"><a href="#inicio">Inicio</a></li>
+    <li><a href="#conocenos">Conócenos</a>
+      <ul><li><a href="#conocenos">Misión</a></li><li><a href="#conocenos">Visión</a></li><li><a href="#conocenos">Historia</a></li></ul>
+    </li>
+    <li><a href="#noticias">Noticias</a></li>
+    <li><a href="#ubicacion">Ubicación</a></li>
+  </ul>
+</div></nav>
+
+<!-- BANNER: cambia img/slide1.svg por tu imagen -->
+<header class="banner" id="inicio"><img src="img/slide1.jpg" alt="Banner principal"></header>
+
+<main><div class="wrap">
+
+  <section>
+    <h2 class="tit">Bienvenida</h2>
+    <div class="texto">
+      <p>Somos una institución comprometida con la formación de profesionales capaces de transformar su entorno mediante el conocimiento, la innovación y el desarrollo tecnológico. A través de la educación, la investigación y la vinculación con la sociedad, impulsamos proyectos que contribuyen al crecimiento de nuestra comunidad y al fortalecimiento de nuestra identidad cultural.</p>
+      <p>En el TecNM trabajamos para brindar a nuestros estudiantes las herramientas y experiencias necesarias para enfrentar los retos actuales, promoviendo una educación con visión, compromiso y sentido humano.</p>
+    </div>
+  </section>
+
+  <section id="conocenos">
+    <h2 class="tit">Conócenos</h2>
+    <div class="conoce">
+      <div class="caja"><h3>Misión</h3><p>Formar profesionistas de nivel superior, participativos, creativos y emprendedores, con principios y valores, a través de una educación de calidad basada en competencias, comprometidos en brindar servicios con un alto nivel de desempeño, para contribuir al desarrollo integral de la sociedad.</p></div>
+      <div class="caja"><h3>Visión</h3><p>Ser una institución de educación superior de excelencia con valores, basada en el liderazgo educativo de alta calidad, que contribuya al desarrollo sostenido, sustentable y equitativo de la nación.
+</p></div>
+      <div class="caja"><h3>Historia</h3><p>El TecNM Campus Tuxtepec inició sus actividades el **19 de septiembre de 1975** con cuatro carreras. Desde entonces, ha crecido en infraestructura y oferta académica, impulsando la educación, la investigación y la innovación tecnológica en la región. En **2025 celebró 50 años de trayectoria**, formando profesionales comprometidos con el desarrollo de la comunidad.
+</p></div>
+    </div>
+  </section>
+
+  <section id="noticias">
+    <h2 class="tit">Noticias</h2>
+    <div class="noticias">
+      <article class="card"><img src="img/noticia1.jpeg" alt="Noticia 1"><h6>Rabbit’s Run 5.1K</h6><a href="#" data-modal="1">Leer más</a></article>
+      <article class="card"><img src="img/noticia2.jpeg" alt="Noticia 2"><h6>51 Aniversario</h6><a href="#" data-modal="2">Leer más</a></article>
+      <article class="card"><img src="img/noticia3.jpeg" alt="Noticia 3"><h6>Arte Geometrico</h6><a href="#" data-modal="3">Leer más</a></article>
+    </div>
+  </section>
+
+  <section id="ubicacion">
+    <h2 class="tit">Ubicación</h2>
+    <div class="ubicacion">
+      <iframe 
+    src="https://maps.google.com/maps?q=Instituto+Tecnológico+de+Tuxtepec,+Calzada+Tecnológico+S/N,+Tuxtepec,+Oaxaca&output=embed"
+    title="Mapa de ubicación del Instituto Tecnológico de Tuxtepec"
+    loading="lazy">
+</iframe>
+      <div class="datos">
+        <h3>Dirección</h3><p>Avenida Dr, Víctor Bravo Ahuja S/N, 5 de Mayo, 68350 San Juan Bautista Tuxtepec, Oax.</p>
+        <h3>Correo</h3><p>cyd_tuxtepec@tecnm.mx</p>
+        <h3>Teléfono</h3>
+<ul>
+    <li>2878756191</li>
+    <li>28752170</li>
+    <li>2878751880</li>
+    <li>2878751044 Ext. 114</li>
+</ul>
+      </div>
+    </div>
+  </section>
+
+</div></main>
+
+<footer><div class="wrap"><a href="#inicio">Aviso de Privacidad</a> · Última actualización: 00/00/0000</div></footer>
+
+<!-- ===== Modales de noticias (se abren sin salir de la página) ===== -->
+<div class="modal-overlay" id="modal-1">
+  <div class="modal-caja">
+    <button class="modal-cerrar" type="button" aria-label="Cerrar">&times;</button>
+    <span class="cat">Comunidad estudiantil</span>
+    <h3>Rabbit’s Run 5.1K</h3>
+    <p class="meta">Publicado el: Sept. 22, 2026, 8:05 p.m. · Redacción Instituto Tecnológico</p>
+    <img class="portada" src="img/noticia-1.jpeg" alt="Imagen de la noticia 1">
+    <div class="cuerpo">
+      <p>🎉🐇💙 ¡SEGUIMOS CELEBRANDO NUESTROS 51 AÑOS! 🎂🎓.</p>
+      <p>La celebración por el 51 Aniversario del Instituto Tecnológico de Tuxtepec continúa con esta segunda galería, que reúne más momentos de alegría, convivencia y orgullo de nuestra gran comunidad tecnológica.<br>🎊 Después de la Rabbit’s Run 5.1K, las Mañanitas y el tradicional pastel, nuestra celebración continuó con una gran kermés, donde compartimos comida, bebidas, música, risas y, sobre todo, la alegría de celebrar juntos un año más de historia.</p>
+      <p>💙💚 ¡51 años se dicen fácil, pero se construyen con miles de historias, esfuerzos, generaciones y sueños!<br><br>🎉 ¡FELIZ 51 ANIVERSARIO, TECNOLÓGICO DE TUXTEPEC! 🐇🎂<br><br>#51Aniversario #OrgulloTecNM #TodosSomosTecNM #InstitutoTecnológicoDeTuxtepec #51AñosDeHistoria</p>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-2">
+  <div class="modal-caja">
+    <button class="modal-cerrar" type="button" aria-label="Cerrar">&times;</button>
+    <span class="cat">Comunidad estudiantil</span>
+    <h3>51 Aniversario</h3>
+    <p class="meta">Publicado el: Sept. 22, 2026, 8:15 p.m. · Redacción Instituto Tecnológico</p>
+    <img class="portada" src="img/noticia-2.jpeg" alt="Imagen de la noticia 2">
+    <div class="cuerpo">
+      <p>🎉🎂🐇 ¡HOY ESTAMOS DE FIESTA! ¡EL TECNOLÓGICO DE TUXTEPEC CUMPLE 51 AÑOS! 🥳🎓💙</p>
+      <p>Desde las 7:00 de la mañana, nuestro Instituto Tecnológico de Tuxtepec se llenó de energía, alegría y orgullo con el arranque de la Rabbit’s Run 5.1K, una carrera conmemorativa que reunió a nuestra comunidad tecnológica para celebrar juntos 51 años de historia, formación y transformación.<br>🏃‍♀️🏃‍♂️ La ruta comenzó en el estacionamiento principal, avanzando hasta el emblemático Conejo, donde se realizó una fotografía conmemorativa que quedará como recuerdo de esta celebración tan especial. Después, nuestros corredores emprendieron el regreso para completar los 5.1 kilómetros y llegar nuevamente a nuestro Tecnológico.</p>
+      <p>🎊 Y esto apenas comenzaba… La celebración continuó con una gran kermés, donde nuestras y nuestros estudiantes, docentes, personal administrativo y los participantes en general disfrutaron de comida, agua, refrescos y, sobre todo, de la convivencia y alegría que caracteriza a nuestra comunidad tecnológica.<br><br>💙💚 51 años formando profesionales.<br><br>51 años construyendo oportunidades.<br><br>51 años transformando vidas.<br><br>51 años llevando con orgullo el nombre del Tecnológico de Tuxtepec.<br><br>🎉 ¡FELIZ 51 ANIVERSARIO, INSTITUTO TECNOLÓGICO DE TUXTEPEC! 🎂🐇</p>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-3">
+  <div class="modal-caja">
+    <button class="modal-cerrar" type="button" aria-label="Cerrar">&times;</button>
+    <span class="cat">Comunidad estudiantil</span>
+    <h3>Arte Geometrico</h3>
+    <p class="meta">Publicado el: Sept. 22, 2026, 8:20 p.m. · Redacción Instituto Tecnológico</p>
+    <img class="portada" src="img/noticia-3.jpeg" alt="Imagen de la noticia 3">
+    <div class="cuerpo">
+      <p>Se llevó a cabo la 1ra Exposición de Arte Geométrico, realizada por las y los alumnos del primer semestre de la 1ra generación de la carrera de Arquitectura del Instituto Tecnológico de Tuxtepec. 👷‍♀️👷‍♂️📐</p>
+      <p>En esta importante actividad estuvieron presentes nuestro Director del Instituto Tecnológico de Tuxtepec, Ing. Sergio Fernando Garibay Armenta, y el Subdirector Académico, Ing. Julián Kuri Mar, quienes acompañaron a nuestra comunidad estudiantil en este significativo ejercicio académico a cargo de su docente la Arq. Patricia Cuenca Sáenz.<br>🚀 En el Instituto Tecnológico de Tuxtepec seguimos creando espacios para que nuestras y nuestros estudiantes lleven sus conocimientos más allá del aula, convirtiendo el aprendizaje en creatividad, expresión y proyectos.</p>
+      <p>👏✨ ¡Muchas felicidades a las y los estudiantes de la primera generación de Arquitectura por esta primera exposición!<br><br>#OrgulloTecNM #TodosSomosTecNM #InstitutoTecnologicoDeTuxtepec #Arquitectura #ArteGeometrico #TalentoTecNM</p>
+    </div>
+  </div>
+</div>
+
+<script>
+document.querySelectorAll('.card a[data-modal]').forEach(function (enlace) {
+  enlace.addEventListener('click', function (e) {
+    e.preventDefault();
+    var modal = document.getElementById('modal-' + enlace.dataset.modal);
+    if (modal) { modal.classList.add('abierto'); document.body.classList.add('modal-bloqueo'); }
+  });
+});
+document.querySelectorAll('.modal-overlay').forEach(function (modal) {
+  modal.addEventListener('click', function (e) {
+    if (e.target === modal) cerrar(modal);
+  });
+  modal.querySelector('.modal-cerrar').addEventListener('click', function () { cerrar(modal); });
+});
+document.addEventListener('keydown', function (e) {
+  if (e.key === 'Escape') document.querySelectorAll('.modal-overlay.abierto').forEach(cerrar);
+});
+function cerrar(modal) {
+  modal.classList.remove('abierto');
+  document.body.classList.remove('modal-bloqueo');
+}
+</script>
+</body></html>
